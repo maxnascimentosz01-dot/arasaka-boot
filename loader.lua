@@ -1,7 +1,7 @@
 -- ArasakaBoot loader
 -- Downloads all chunks from a GitHub raw URL and executes them as one chunk
 -- so shared locals stay in scope. Edit BASE to point at your repo/branch.
-local BASE = "https://raw.githubusercontent.com/USER/REPO/BRANCH/src/chunks/"
+local BASE = "https://raw.githubusercontent.com/maxnascimentosz01-dot/arasaka-boot/main/src/chunks/"
 local CHUNKS = {
     "chunk_01.lua","chunk_02.lua","chunk_03.lua","chunk_04.lua",
     "chunk_05.lua","chunk_06.lua","chunk_07.lua","chunk_08.lua",
